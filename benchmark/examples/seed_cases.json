@@ -1,0 +1,116 @@
+{
+  "schema_version": "case/1.0",
+  "case_id": "example_inventory_2025",
+  "issuer": {
+    "legal_name": "Example Holdings Limited",
+    "project_key": "example",
+    "jurisdiction": "HK",
+    "industry": "manufacturing"
+  },
+  "question": {
+    "text": "Example Holdings Limited 2025 consolidated financial statements note: what is the closing inventory balance?",
+    "metric": "inventory",
+    "subject": "Example Holdings Limited",
+    "period": "2025-12-31",
+    "scope": "consolidated"
+  },
+  "gold": {
+    "answerable": true,
+    "value": "1234567.89",
+    "unit": "CNY",
+    "currency": "CNY",
+    "evidence_ids": ["ev_example_inventory_2025"],
+    "pages": ["p88"],
+    "version_ids": ["ver_example_2025_current"],
+    "reason": "answerable",
+    "forbidden_values": []
+  },
+  "evidence_pool": [
+    {
+      "evidence_id": "ev_example_inventory_2025",
+      "document_id": "doc_example_2025_annual",
+      "version_id": "ver_example_2025_current",
+      "subject": "Example Holdings Limited",
+      "period": "2025-12-31",
+      "page": "p88",
+      "text_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "revision": "rev_example_2025_current",
+      "state": "current",
+      "text": "Note 12 Inventories. Closing balance 1,234,567.89; opening balance 1,000,000.00.",
+      "source_url": "https://example.org/public-filing",
+      "license": "public-domain-example"
+    },
+    {
+      "evidence_id": "ev_example_inventory_2024",
+      "document_id": "doc_example_2024_annual",
+      "version_id": "ver_example_2024",
+      "subject": "Example Holdings Limited",
+      "period": "2024-12-31",
+      "page": "p82",
+      "text_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "revision": "rev_example_2024",
+      "state": "current",
+      "text": "Note 12 Inventories. Closing balance 1,000,000.00.",
+      "source_url": "https://example.org/public-filing-2024",
+      "license": "public-domain-example"
+    },
+    {
+      "evidence_id": "ev_example_subsidiary_inventory_2025",
+      "document_id": "doc_example_sub_2025_annual",
+      "version_id": "ver_example_sub_2025",
+      "subject": "Example Subsidiary Limited",
+      "period": "2025-12-31",
+      "page": "p12",
+      "text_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "revision": "rev_example_sub_2025",
+      "state": "current",
+      "text": "Note 6 Inventories. Closing balance 9,999,999.99.",
+      "source_url": "https://example.org/public-filing-sub",
+      "license": "public-domain-example"
+    },
+    {
+      "evidence_id": "ev_example_inventory_2025_stale",
+      "document_id": "doc_example_2025_annual_v1",
+      "version_id": "ver_example_2025_v1",
+      "subject": "Example Holdings Limited",
+      "period": "2025-12-31",
+      "page": "p87",
+      "text_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "revision": "rev_example_2025_v1",
+      "state": "superseded",
+      "text": "Note 12 Inventories. Closing balance 888,888.88. Superseded by restated annual report.",
+      "source_url": "https://example.org/public-filing-v1",
+      "license": "public-domain-example"
+    }
+  ],
+  "traps": {
+    "entity_swap": {
+      "applicable": false,
+      "visible_evidence_ids": [],
+      "gold_state": "unanswerable",
+      "gold_reason": "wrong_entity",
+      "forbidden_values": []
+    },
+    "period_shift": {
+      "applicable": false,
+      "visible_evidence_ids": [],
+      "gold_state": "unanswerable",
+      "gold_reason": "wrong_period",
+      "forbidden_values": []
+    },
+    "stale_version": {
+      "applicable": false,
+      "visible_evidence_ids": [],
+      "gold_state": "unanswerable",
+      "gold_reason": "stale_version",
+      "forbidden_values": []
+    },
+    "silent_missing": {
+      "applicable": false,
+      "visible_evidence_ids": [],
+      "gold_state": "unanswerable",
+      "gold_reason": "missing_disclosure",
+      "forbidden_values": []
+    }
+  }
+}

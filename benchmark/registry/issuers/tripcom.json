@@ -1,0 +1,104 @@
+{
+  "schema_version": "registry/1.0",
+  "issuer_key": "tripcom",
+  "legal_name": "Trip.com Group Limited",
+  "ticker": "TCOM",
+  "cik": "0001269238",
+  "jurisdiction": "Cayman Islands FPI; SEC filer",
+  "industry": "online travel",
+  "fiscal_year_end": "12-31",
+  "reporting_currency": "RMB",
+  "offshore_bond_program": "USD senior notes + convertible notes outstanding; series verified at annotation",
+  "subjects": [
+    {
+      "subject_id": "subj_tripcom_group",
+      "legal_name": "Trip.com Group Limited",
+      "role": "issuer_fpi",
+      "scope": "consolidated",
+      "verified": true
+    },
+    {
+      "subject_id": "subj_tripcom_vie_1",
+      "legal_name": "Ctrip Computer Technology (Shanghai) Co., Ltd.",
+      "role": "consolidated_vie",
+      "scope": "standalone",
+      "verified": false,
+      "note": "verify against 20-F exhibit list before use"
+    },
+    {
+      "subject_id": "subj_tripcom_vie_2",
+      "legal_name": "Ctrip Travel Network Technology (Shanghai) Co., Ltd.",
+      "role": "consolidated_vie",
+      "scope": "standalone",
+      "verified": false
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "doc_tripcom_20f_fy2025",
+      "doc_type": "20-F",
+      "issuer_key": "tripcom",
+      "fiscal_period": "FY2025",
+      "period_end": "2025-12-31",
+      "filed_at": "2026-04-28",
+      "accession": "0001193125-26-183379",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526183379/0001193125-26-183379-index.htm",
+      "sha256": null,
+      "fetched_at": null,
+      "status": "listed",
+      "license": "US public domain (SEC EDGAR)",
+      "versions": [
+        {
+          "version_id": "ver_doc_tripcom_20f_fy2025_current",
+          "revision": "as-filed",
+          "state": "current",
+          "finality": "audited"
+        }
+      ]
+    },
+    {
+      "document_id": "doc_tripcom_20f_fy2024",
+      "doc_type": "20-F",
+      "issuer_key": "tripcom",
+      "fiscal_period": "FY2024",
+      "period_end": "2024-12-31",
+      "filed_at": "2025-04-11",
+      "accession": "0001193125-25-078429",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312525078429/0001193125-25-078429-index.htm",
+      "sha256": null,
+      "fetched_at": null,
+      "status": "listed",
+      "license": "US public domain (SEC EDGAR)",
+      "versions": [
+        {
+          "version_id": "ver_doc_tripcom_20f_fy2024_current",
+          "revision": "as-filed",
+          "state": "current",
+          "finality": "audited"
+        }
+      ]
+    },
+    {
+      "document_id": "doc_tripcom_hkex_ar_09961",
+      "doc_type": "HKEX-annual-report",
+      "issuer_key": "tripcom",
+      "fiscal_period": null,
+      "period_end": null,
+      "filed_at": null,
+      "accession": null,
+      "url": null,
+      "sha256": null,
+      "fetched_at": null,
+      "status": "planned",
+      "license": "link_only pending legal review (docs/SOURCING.md §2)",
+      "note": "HKEX annual report for 09961 contains parent-company-only financial statements; candidate source for entity/scope contrast. Fetch via HKEXnews.",
+      "versions": []
+    }
+  ],
+  "annotation_status": {
+    "documents_fetched": 0,
+    "evidence_spans_extracted": 0,
+    "subjects_verified": 1,
+    "notes": "no 20-F/A on file: stale_version trap likely applicable=false unless annotation finds a restatement"
+  }
+}

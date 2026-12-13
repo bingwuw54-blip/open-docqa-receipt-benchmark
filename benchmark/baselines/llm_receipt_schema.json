@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLM citation-RAG baseline answer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["answerable", "value", "evidence_id", "refusal_reason"],
+  "properties": {
+    "answerable": {"type": "boolean"},
+    "value": {"type": ["string", "null"],
+              "description": "exact numeric/text answer as printed in the evidence, null if not answerable"},
+    "evidence_id": {"type": ["string", "null"],
+                    "description": "id of the evidence unit that supports the answer, null if not answerable"},
+    "refusal_reason": {"type": ["string", "null"],
+                       "description": "short reason when answerable=false, null otherwise"}
+  }
+}

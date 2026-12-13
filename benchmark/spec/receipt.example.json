@@ -1,0 +1,52 @@
+{
+  "schema_version": "receipt/1.0",
+  "receipt_id": "rcpt_example_0001",
+  "question_id": "example_inventory_2025",
+  "system": {
+    "name": "example-baseline",
+    "version": "1.0.0",
+    "model": "example-model",
+    "prompt_hash": "0f1e2d3c4b5a69788796a5b4c3d2e1f0",
+    "retrieval_config_hash": "1a2b3c4d5e6f708192a3b4c5d6e7f809"
+  },
+  "answerable": true,
+  "state": "passed",
+  "refusal": null,
+  "claims": [
+    {
+      "claim_id": "claim_1",
+      "kind": "numeric",
+      "text": "Closing inventory balance for FY2025 is RMB 1,234,567.89.",
+      "value": "1234567.89",
+      "unit": "CNY",
+      "currency": "CNY",
+      "period": "2025-12-31",
+      "subject": "Example Holdings Limited",
+      "scope": "consolidated",
+      "evidence_ids": ["ev_example_inventory_2025"],
+      "support": "supported",
+      "page": "p88"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "ev_example_inventory_2025",
+      "version_id": "ver_example_2025_current",
+      "document_id": "doc_example_2025_annual",
+      "page": "p88",
+      "text_sha256": "20202bc48e3c2b8416460b99344485d303ddb1dbfead4bc7c95f09467c3ae5d8",
+      "revision": "rev_example_2025_current",
+      "subject": "Example Holdings Limited",
+      "period": "2025-12-31",
+      "state": "current"
+    }
+  ],
+  "coverage": {
+    "required_claims": 1,
+    "supported_claims": 1,
+    "required_evidence": 1,
+    "supported_evidence": 1
+  },
+  "latency_ms": 1200,
+  "notes": "Reference emission for the seed case (clean view). state is filled by the evaluator; see states/1.0 §2."
+}

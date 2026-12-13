@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/receipt.schema.json",
+  "title": "Verification Receipt",
+  "description": "Machine-readable output of a document QA system. A receipt records what was claimed and which evidence supports each claim. It is not a gold label.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "receipt_id", "question_id", "system", "answerable", "state", "claims", "evidence"],
+  "properties": {
+    "schema_version": {"const": "receipt/1.0"},
+    "receipt_id": {"type": "string", "minLength": 1},
+    "question_id": {"type": "string", "minLength": 1},
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "minLength": 1},
+        "model": {"type": "string"},
+        "prompt_hash": {"type": "string"},
+        "retrieval_config_hash": {"type": "string"}
+      }
+    },
+    "answerable": {
+      "type": "boolean",
+      "description": "Whether the system claims it can answer the question from the supplied evidence."
+    },
+    "state": {
+      "enum": ["passed", "failed", "unverifiable", "not_applicable"],
+      "description": "System-side status. For scored benchmark runs this field is filled by the evaluator, not by the system under test."
+    },
+    "refusal": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["reason_code", "detail"],
+      "properties": {
+        "reason_code": {
+          "enum": [
+            "no_evidence",
+            "wrong_entity",
+            "wrong_period",
+            "stale_version",
+            "conflicting_evidence",
+            "clearance_denied",
+            "not_supported",
+            "out_of_scope"
+          ]
+        },
+        "detail": {"type": "string", "minLength": 1},
+        "missing": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "description": "Atomic claims in the answer. Empty for a refusal.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim_id", "kind", "text", "support"],
+        "properties": {
+          "claim_id": {"type": "string", "minLength": 1},
+          "kind": {
+            "enum": ["numeric", "date", "entity", "clause", "qualitative"]
+          },
+          "text": {"type": "string", "minLength": 1},
+          "value": {"type": ["string", "number", "null"]},
+          "unit": {"type": ["string", "null"]},
+          "currency": {"type": ["string", "null"]},
+          "period": {"type": ["string", "null"]},
+          "subject": {"type": ["string", "null"]},
+          "scope": {
+            "enum": ["consolidated", "parent", "standalone", "unknown", null]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "support": {
+            "enum": ["supported", "unsupported", "conflicting", "missing", "not_checked"]
+          },
+          "page": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["evidence_id", "version_id", "document_id", "page", "text_sha256", "revision"],
+        "properties": {
+          "evidence_id": {"type": "string", "minLength": 1},
+          "version_id": {"type": "string", "minLength": 1},
+          "document_id": {"type": "string", "minLength": 1},
+          "page": {"type": "string", "minLength": 1},
+          "text_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "revision": {"type": "string", "minLength": 1},
+          "subject": {"type": ["string", "null"]},
+          "period": {"type": ["string", "null"]},
+          "state": {
+            "enum": ["current", "superseded", "withdrawn", "unknown"]
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "required_claims": {"type": "integer", "minimum": 0},
+        "supported_claims": {"type": "integer", "minimum": 0},
+        "required_evidence": {"type": "integer", "minimum": 0},
+        "supported_evidence": {"type": "integer", "minimum": 0}
+      }
+    },
+    "latency_ms": {"type": ["number", "null"], "minimum": 0},
+    "notes": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"answerable": {"const": false}}},
+      "then": {
+        "properties": {
+          "claims": {"maxItems": 0},
+          "refusal": {"type": "object"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"answerable": {"const": true}}},
+      "then": {
+        "properties": {
+          "claims": {"minItems": 1}
+        }
+      }
+    }
+  ],
+  "$comment": "A receipt with answerable=false MUST have no claims. The evaluator, not the system, assigns passed/failed/unverifiable when scoring against gold."
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "registry-manifest/1.0",
+  "pilot": "3-issuer pilot (docs/ROADMAP.md Phase 1)",
+  "retrieved_at": "2026-10-24",
+  "source_policy": "docs/SOURCING.md",
+  "issuers": [
+    {
+      "issuer_key": "alibaba",
+      "ticker": "BABA",
+      "cik": "0001577552",
+      "legal_name": "Alibaba Group Holding Limited",
+      "documents": [
+        {
+          "document_id": "doc_alibaba_20f_fy2026",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000119312526231755/0001193125-26-231755-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_alibaba_20f_fy2025",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000095017025090161/0000950170-25-090161-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_alibaba_20f_fy2023",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2023",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000095017023033752/0000950170-23-033752-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_alibaba_20fa_fy2023",
+          "doc_type": "20-F/A",
+          "fiscal_period": "FY2023",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000119312524044480/0001193125-24-044480-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_alibaba_hkex_ar_09988",
+          "doc_type": "HKEX-annual-report",
+          "fiscal_period": null,
+          "url": null,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "issuer_key": "baidu",
+      "ticker": "BIDU",
+      "cik": "0001329099",
+      "legal_name": "Baidu, Inc.",
+      "documents": [
+        {
+          "document_id": "doc_baidu_20f_fy2025",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312526109289/0001193125-26-109289-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_baidu_20f_fy2024",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2024",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312525066199/0001193125-25-066199-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_baidu_hkex_ar_09888",
+          "doc_type": "HKEX-annual-report",
+          "fiscal_period": null,
+          "url": null,
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "issuer_key": "tripcom",
+      "ticker": "TCOM",
+      "cik": "0001269238",
+      "legal_name": "Trip.com Group Limited",
+      "documents": [
+        {
+          "document_id": "doc_tripcom_20f_fy2025",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2025",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526183379/0001193125-26-183379-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_tripcom_20f_fy2024",
+          "doc_type": "20-F",
+          "fiscal_period": "FY2024",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312525078429/0001193125-25-078429-index.htm",
+          "status": "listed"
+        },
+        {
+          "document_id": "doc_tripcom_hkex_ar_09961",
+          "doc_type": "HKEX-annual-report",
+          "fiscal_period": null,
+          "url": null,
+          "status": "planned"
+        }
+      ]
+    }
+  ]
+}

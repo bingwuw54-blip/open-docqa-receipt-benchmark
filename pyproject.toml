@@ -1,0 +1,10 @@
+[project]
+name = "open-docqa-receipt-benchmark"
+version = "0.1.0"
+description = "Gold-by-construction document QA benchmark for entity, period, version, and disclosure traps"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["benchmark/tests"]
+addopts = "-q"

@@ -1,0 +1,27 @@
+# Downloaded public documents and derived corpus: rebuild from the manifest.
+data/
+corpus/
+downloads/
+
+# Generated pilot annotation workbook (rebuild via build_pilot)
+benchmark/annotation/workbook/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

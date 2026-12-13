@@ -1,0 +1,104 @@
+{
+  "schema_version": "registry/1.0",
+  "issuer_key": "baidu",
+  "legal_name": "Baidu, Inc.",
+  "ticker": "BIDU",
+  "cik": "0001329099",
+  "jurisdiction": "Cayman Islands FPI; SEC filer",
+  "industry": "internet search / AI cloud",
+  "fiscal_year_end": "12-31",
+  "reporting_currency": "RMB",
+  "offshore_bond_program": "USD senior notes outstanding; series verified at annotation",
+  "subjects": [
+    {
+      "subject_id": "subj_baidu_group",
+      "legal_name": "Baidu, Inc.",
+      "role": "issuer_fpi",
+      "scope": "consolidated",
+      "verified": true
+    },
+    {
+      "subject_id": "subj_baidu_vie_1",
+      "legal_name": "Baidu Online Network Technology (Beijing) Co., Ltd.",
+      "role": "consolidated_vie",
+      "scope": "standalone",
+      "verified": false,
+      "note": "verify against 20-F exhibit list before use"
+    },
+    {
+      "subject_id": "subj_baidu_vie_2",
+      "legal_name": "Baidu Netcom Science and Technology Co., Ltd.",
+      "role": "consolidated_vie",
+      "scope": "standalone",
+      "verified": false
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "doc_baidu_20f_fy2025",
+      "doc_type": "20-F",
+      "issuer_key": "baidu",
+      "fiscal_period": "FY2025",
+      "period_end": "2025-12-31",
+      "filed_at": "2026-03-17",
+      "accession": "0001193125-26-109289",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312526109289/0001193125-26-109289-index.htm",
+      "sha256": null,
+      "fetched_at": null,
+      "status": "listed",
+      "license": "US public domain (SEC EDGAR)",
+      "versions": [
+        {
+          "version_id": "ver_doc_baidu_20f_fy2025_current",
+          "revision": "as-filed",
+          "state": "current",
+          "finality": "audited"
+        }
+      ]
+    },
+    {
+      "document_id": "doc_baidu_20f_fy2024",
+      "doc_type": "20-F",
+      "issuer_key": "baidu",
+      "fiscal_period": "FY2024",
+      "period_end": "2024-12-31",
+      "filed_at": "2025-03-28",
+      "accession": "0001193125-25-066199",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312525066199/0001193125-25-066199-index.htm",
+      "sha256": null,
+      "fetched_at": null,
+      "status": "listed",
+      "license": "US public domain (SEC EDGAR)",
+      "versions": [
+        {
+          "version_id": "ver_doc_baidu_20f_fy2024_current",
+          "revision": "as-filed",
+          "state": "current",
+          "finality": "audited"
+        }
+      ]
+    },
+    {
+      "document_id": "doc_baidu_hkex_ar_09888",
+      "doc_type": "HKEX-annual-report",
+      "issuer_key": "baidu",
+      "fiscal_period": null,
+      "period_end": null,
+      "filed_at": null,
+      "accession": null,
+      "url": null,
+      "sha256": null,
+      "fetched_at": null,
+      "status": "planned",
+      "license": "link_only pending legal review (docs/SOURCING.md §2)",
+      "note": "HKEX annual report for 09888 contains parent-company-only financial statements; candidate source for entity/scope contrast. Fetch via HKEXnews.",
+      "versions": []
+    }
+  ],
+  "annotation_status": {
+    "documents_fetched": 0,
+    "evidence_spans_extracted": 0,
+    "subjects_verified": 1,
+    "notes": "no 20-F/A on file: stale_version trap likely applicable=false unless annotation finds a restatement"
+  }
+}
