@@ -10,6 +10,8 @@ scores **false passes** — substantive answers given on cases where the correct
 behaviour is to refuse — and it builds its gold by construction: every trap is a
 deterministic view over a document graph, so labels cannot drift with the annotator.
 
+**Showcase:** [The answer looked right. The evidence did not.](https://bingwuw54-blip.github.io/open-docqa-receipt-benchmark/) — a visual walkthrough of the false-pass problem, the four trap overlays, and what the pilot does and does not claim.
+
 ## What is here
 
 ```
@@ -27,7 +29,7 @@ benchmark/
   baselines/                # BM25 citation-only control; LLM arm with binding metadata
   examples/                 # fictitious issuer, smoke test only
   tests/
-docs/                       # licensing decision, sourcing policy, roadmap
+docs/                       # licensing decision, sourcing policy, roadmap, showcase page
 ```
 
 ## Status (2026-12-13)
